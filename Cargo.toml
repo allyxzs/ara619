@@ -1,0 +1,18 @@
+[package]
+name = "ara619"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 619 Ponte Social — métricas e posts num só lugar, 100% local, só stdlib Rust"
+license = "MIT"
+
+[lib]
+name = "ara619"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara619"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
