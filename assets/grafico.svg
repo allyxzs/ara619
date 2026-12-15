@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="342" viewBox="0 0 820 342">
+<rect width="820" height="100%" fill="#10142e"/>
+<circle cx="30" cy="24" r="7" fill="#ffd60a"/>
+<circle cx="70" cy="24" r="7" fill="#ff8fa3"/>
+<circle cx="110" cy="24" r="7" fill="#ffd60a"/>
+<circle cx="150" cy="24" r="7" fill="#ff8fa3"/>
+<circle cx="190" cy="24" r="7" fill="#ffd60a"/>
+<circle cx="230" cy="24" r="7" fill="#ff8fa3"/>
+<circle cx="270" cy="24" r="7" fill="#ffd60a"/>
+<circle cx="310" cy="24" r="7" fill="#ff8fa3"/>
+<circle cx="350" cy="24" r="7" fill="#ffd60a"/>
+<circle cx="390" cy="24" r="7" fill="#ff8fa3"/>
+<circle cx="430" cy="24" r="7" fill="#ffd60a"/>
+<circle cx="470" cy="24" r="7" fill="#ff8fa3"/>
+<circle cx="510" cy="24" r="7" fill="#ffd60a"/>
+<circle cx="550" cy="24" r="7" fill="#ff8fa3"/>
+<circle cx="590" cy="24" r="7" fill="#ffd60a"/>
+<circle cx="630" cy="24" r="7" fill="#ff8fa3"/>
+<circle cx="670" cy="24" r="7" fill="#ffd60a"/>
+<circle cx="710" cy="24" r="7" fill="#ff8fa3"/>
+<circle cx="750" cy="24" r="7" fill="#ffd60a"/>
+<circle cx="790" cy="24" r="7" fill="#ff8fa3"/>
+<text x="410" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#fff3d6">PONTE SOCIAL · alcance por plataforma</text>
+<text x="410" y="100" text-anchor="middle" font-family="monospace" font-size="16" fill="#c7cdf5">alcance total 323.400 · engajamento 44.955 · taxa geral 13,90%</text>
+<text x="30" y="152" font-family="monospace" font-size="17" fill="#fff3d6">TikTok</text>
+<rect x="170" y="130" width="470" height="30" rx="4" fill="#ffb703"/>
+<text x="650" y="151" font-family="monospace" font-size="16" fill="#ffffff">199.000 · taxa 16,11%</text>
+<text x="30" y="216" font-family="monospace" font-size="17" fill="#fff3d6">Instagram</text>
+<rect x="170" y="194" width="182" height="30" rx="4" fill="#fb7185"/>
+<text x="362" y="215" font-family="monospace" font-size="16" fill="#ffffff">77.100 · taxa 10,82%</text>
+<text x="30" y="280" font-family="monospace" font-size="17" fill="#fff3d6">YouTube</text>
+<rect x="170" y="258" width="112" height="30" rx="4" fill="#38bdf8"/>
+<text x="292" y="279" font-family="monospace" font-size="16" fill="#ffffff">47.300 · taxa 9,62%</text>
+</svg>
